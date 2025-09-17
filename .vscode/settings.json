@@ -1,0 +1,5 @@
+{
+  "yaml.schemas": {
+    "https://www.schemastore.org/github-workflow.json": "file:///Users/aungkaungmyat/Desktop/personal%20projects/devops-pipelines/.github/workflows/pipeline.yaml"
+  }
+}
